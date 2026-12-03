@@ -1,41 +1,40 @@
-# Python-Project-Loan-Eligibility-Calculator
-## Overview
-This project implements a rule‑based loan eligibility engine using Python.
-It evaluates an applicant’s age, credit score, income, and debt-to-income ratio to determine loan approval.
-The project reflects my background in banking operations and my transition into data science.
+# Loan Application Eligibility Checker
 
-## Project Structure
-loan-eligibility-calculator/
-│── main.py
-│── sample_data.csv           (optional)
-│── analysis.py               (optional)
-│── README.md
+ **Live App:** [Click here to test the Loan Application Checker](https://python-project-jluokunvdybcmwxlzse7hk.streamlit.app/)
 
-## Skills Demonstrated
-- Object-Oriented Programming (Classes & Methods)
-- Conditional Logic & Rule-Based Decision Systems
-- Debt-to-Income (DTI) Calculation
-- Clean Code Structure
-- CSV Reading & Simple Data Analysis
-## Eligibility Rules Implemented
-- Minimum age requirement
-- Minimum credit score requirement
-- Debt-to-income ratio threshold
-- Automatic rejection for invalid inputs
+## Project Overview
+An end-to-end Python and Streamlit web application that automates loan underwriting decisions using object-oriented business rules. Users can evaluate individual loan applicants in real time or upload a CSV file to process batch applications.
+
+
+##  Underwriting Rules (`loan_application` Class)
+Each applicant is evaluated sequentially against three core banking policy criteria:
+1. **Minimum Age Requirement:** Applicants must be **over 18 years old**.
+2. **Minimum Credit Score:** Applicants must have a credit score of **700 or higher**.
+3. **Debt-to-Income (DTI) Ratio:** Calculated as `(debt / income) × 100`. Applicants must maintain a **DTI below 40%** to qualify for approval.
+
+---
+
 ## Features
-- Class-based design (LoanApplication)
-- Eligibility calculation
-- Debt-to-income ratio computation
-- Final decision output with explanation
-## How to Run
-python main.py
-## What I Learned
-- How to translate domain knowledge (banking) into Python logic
-- How to design a clean, modular class structure
-- How to compute financial ratios programmatically
-- How to document and present a Python project professionally
-## Future Enhancements
-- Add a simple UI
-- Add machine learning model for prediction
-- Integrate with a database
+* **Single Applicant Check:** Interactive form to input applicant details (`full_name`, `address`, `age`, `credit_score`, `income`, `debt`) and receive an instant **Approved** or **Rejected** decision with the exact reason.
+* **Batch CSV Processing:** Automatically evaluates `loan_applicants.csv` on load and allows users to upload their own CSV files for bulk decisioning.
+
+---
+
+## Repository Structure
+* `app.py` — Streamlit web application and `loan_application` underwriting logic.
+* `loan_applicants.csv` — Sample dataset of 30 loan applicants for batch testing.
+* `python project.ipynb` — Original Jupyter Notebook prototype and batch evaluation script.
+* `requirements.txt` — Python dependencies (`streamlit`, `pandas`).
+
+---
+
+## Tech Stack & Local Setup
+* **Tools:** Python 3, Pandas, Streamlit
+* **Run Locally:**
+  ```bash
+  git clone https://github.com<your-repo-name>.git
+  cd <your-repo-name>
+  pip install -r requirements.txt
+  streamlit run app.py
+  ```
 
