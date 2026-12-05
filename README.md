@@ -32,8 +32,8 @@ Each applicant is evaluated sequentially against three core banking policy crite
 * **Tools:** Python 3, Pandas, Streamlit
 * **Run Locally:**
   ```bash
-  git clone https://github.com<your-repo-name>.git
-  cd <your-repo-name>
+  git clone https://github.com<Divyak1110/Python-Project>.git
+  cd <Divyak1110/Python-Project>
   pip install -r requirements.txt
   streamlit run app.py
   ```
