@@ -33,7 +33,7 @@ Each applicant is evaluated sequentially against three core banking policy crite
 * **Run Locally:**
   ```bash
   git clone https://github.com
-  cd <Divyak1110/Python-Project>
+  cd Python-Project
   pip install -r requirements.txt
   streamlit run app.py
   ```
